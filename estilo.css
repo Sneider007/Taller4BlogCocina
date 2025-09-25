@@ -1,0 +1,373 @@
+* {
+  margin: 0; /* márgenes */
+  padding: 15px; /* Quita relleno */
+  box-sizing: border-box; /* Incluye borde y padding en el tamaño */
+}
+
+body { /* Estilo base */
+  font-family: "Poppins", Arial, sans-serif; /* Tipografía */
+  color: #333; /* Color de texto */
+  background-color: #fafafa; /* Fondo */
+  line-height: 1.6; /* Altura de línea */
+}
+
+/* ===== HEADER ===== */
+.header { /* Contenedor header */
+  background: #fff8f0; /* Fondo crema */
+  display: flex; /* Flexbox */
+  justify-content: space-between; /* Espaciado */
+  align-items: center; /* Centrado vertical */
+  padding: 15px 10%; /* Relleno */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Sombra */
+  position: sticky; /* Fijo al hacer scroll */
+  top: 0; /* Arriba */
+  z-index: 100; /* Prioridad */
+}
+
+.logo { /* Logo contenedor */
+  display: flex; /* Flex */
+  align-items: center; /* Centrado vertical */
+  gap: 10px; /* Espacio */
+}
+
+.logo img { /* Imagen logo */
+  width: 50px; /* Ancho */
+  height: 50px; /* Alto */
+}
+
+.logo h1 { /* Texto logo */
+  font-size: 1.5rem; /* Tamaño */
+  color: #e67e22; /* Naranja */
+}
+
+.nav ul { /* Lista nav */
+  display: flex; /* Horizontal */
+  list-style: none; /* Sin viñetas */
+  gap: 20px; /* Espaciado */
+}
+
+.nav a { /* Links nav */
+  text-decoration: none; /* Sin subrayado */
+  font-weight: 500; /* Negrita media */
+  color: #444; /* Gris */
+  transition: color 0.3s; /* Transición */
+}
+
+.nav a:hover { /* Hover nav */
+  color: #e67e22; /* Naranja */
+}
+
+/* ===== HERO ===== */
+.hero { /* Sección hero */
+  background: url("img/hero-food.jpg") no-repeat center/cover; /* Imagen fondo */
+  color: white; /* Texto blanco */
+  text-align: center; /* Centrado */
+  padding: 120px 20px; /* Espaciado */
+  position: relative; /* Posición relativa */
+}
+
+.hero::after { /* Capa oscura */
+  content: ""; /* Obligatorio */
+  position: absolute; /* Cubre todo */
+  inset: 0; /* Todos los lados */
+  background: rgba(0,0,0,0.5); /* Negro transparente */
+}
+
+.hero-content { /* Contenido hero */
+  position: relative; /* Encima de la capa */
+  z-index: 1; /* Prioridad */
+  max-width: 700px; /* Ancho máximo */
+  margin: auto; /* Centrado */
+}
+
+.hero h2 { /* Título hero */
+  font-size: 2.5rem; /* Tamaño */
+  margin-bottom: 15px; /* Espaciado */
+}
+
+.hero p { /* Texto hero */
+  margin-bottom: 25px; /* Espaciado */
+  font-size: 1.1rem; /* Tamaño */
+}
+
+.btn { /* Botón base */
+  background: #e67e22; /* Naranja */
+  color: white; /* Texto blanco */
+  padding: 12px 25px; /* Relleno */
+  border-radius: 30px; /* Bordes redondeados */
+  text-decoration: none; /* Sin subrayado */
+  font-weight: bold; /* Negrita */
+  transition: background 0.3s; /* Transición */
+}
+
+.btn:hover { /* Hover botón */
+  background: #cf711f; /* Más oscuro */
+}
+
+/* ===== MENÚ DESTACADO ===== */
+.menu { /* Sección menú */
+  padding: 60px 10%; /* Espaciado */
+  text-align: center; /* Centrado */
+  background: #fff; /* Fondo blanco */
+}
+
+.menu h2 { /* Título menú */
+  font-size: 2rem; /* Tamaño */
+  margin-bottom: 40px; /* Espaciado */
+  color: #e67e22; /* Naranja */
+}
+
+.menu-grid { /* Contenedor de platos */
+  display: grid; /* Grid */
+  gap: 30px; /* Espaciado */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Responsivo */
+}
+
+.menu-item { /* Tarjeta plato */
+  background: #fff8f0; /* Fondo crema */
+  border-radius: 12px; /* Bordes redondeados */
+  padding: 20px; /* Espaciado interno */
+  transition: transform 0.3s; /* Animación */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* Sombra */
+}
+
+.menu-item:hover { /* Hover tarjeta */
+  transform: translateY(-5px); /* Levantar */
+}
+
+.menu-item img { /* Imagen plato */
+  width: 100%; /* Ancho completo */
+  border-radius: 12px; /* Bordes redondeados */
+  margin-bottom: 15px; /* Espaciado */
+}
+
+.menu-item h3 { /* Título plato */
+  margin-bottom: 10px; /* Espaciado */
+}
+
+.precio { /* Precio */
+  display: inline-block; /* Bloque en línea */
+  margin-top: 10px; /* Espaciado */
+  font-weight: bold; /* Negrita */
+  color: #27ae60; /* Verde */
+}
+
+/* ===== RECETAS ===== */
+.recetas { /* Sección recetas */
+  padding: 60px 10%; /* Espaciado */
+  background: #fafafa; /* Fondo */
+  text-align: center; /* Centrado */
+}
+
+.recetas h2 { /* Título recetas */
+  font-size: 2rem; /* Tamaño */
+  margin-bottom: 40px; /* Espaciado */
+  color: #e67e22; /* Naranja */
+}
+
+.recetas-grid { /* Contenedor recetas */
+  display: grid; /* Grid */
+  gap: 30px; /* Espaciado */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Responsivo */
+}
+
+.recetas-grid article { /* Tarjeta receta */
+  background: white; /* Fondo */
+  border-radius: 12px; /* Bordes redondeados */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* Sombra */
+  overflow: hidden; /* Corta contenido */
+}
+
+.recetas-grid img { /* Imagen receta */
+  width: 100%; /* Ancho completo */
+  height: 200px; /* Alto fijo */
+  object-fit: cover; /* Recorte proporcional */
+}
+
+.recetas-grid h3 { /* Título receta */
+  margin: 15px 0 10px; /* Espaciado */
+}
+
+.recetas-grid p { /* Texto receta */
+  padding: 0 15px 20px; /* Espaciado */
+}
+
+/* ===== COMENTARIOS ===== */
+.comentarios { /* Sección comentarios */
+  padding: 60px 10%; /* Espaciado */
+  background: #fff8f0; /* Fondo crema */
+  text-align: center; /* Centrado */
+}
+
+.comentarios h2 { /* Título comentarios */
+  font-size: 2rem; /* Tamaño */
+  margin-bottom: 40px; /* Espaciado */
+  color: #e67e22; /* Naranja */
+}
+
+.comentarios-grid { /* Contenedor comentarios */
+  display: grid; /* Grid */
+  gap: 30px; /* Espaciado */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Responsivo */
+  margin-bottom: 40px; /* Espaciado */
+}
+
+.comentarios blockquote { /* Comentario */
+  background: white; /* Fondo */
+  padding: 20px; /* Espaciado */
+  border-radius: 12px; /* Bordes redondeados */
+  font-style: italic; /* Estilo cursiva */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* Sombra */
+}
+
+.comentarios blockquote cite { /* Autor */
+  display: block; /* Bloque */
+  margin-top: 10px; /* Espaciado */
+  font-weight: bold; /* Negrita */
+  color: #555; /* Gris */
+}
+
+/* Formulario comentarios */
+.form-comentarios { /* Contenedor formulario */
+  max-width: 600px; /* Ancho máximo */
+  margin: auto; /* Centrado */
+  text-align: left; /* Izquierda */
+}
+
+.form-comentarios h3 { /* Título form */
+  margin-bottom: 15px; /* Espaciado */
+  color: #333; /* Gris */
+}
+
+.form-comentarios textarea { /* Área de texto */
+  width: 100%; /* Ancho completo */
+  height: 120px; /* Alto fijo */
+  padding: 15px; /* Espaciado */
+  border: 2px solid #e67e22; /* Borde naranja */
+  border-radius: 12px; /* Bordes redondeados */
+  resize: none; /* Sin redimensionar */
+  margin-bottom: 15px; /* Espaciado */
+  font-family: inherit; /* Fuente heredada */
+}
+
+.form-comentarios button { /* Botón form */
+  background: #e67e22; /* Naranja */
+  color: white; /* Texto blanco */
+  border: none; /* Sin borde */
+  padding: 12px 25px; /* Espaciado */
+  border-radius: 30px; /* Redondeado */
+  cursor: pointer; /* Manito */
+  font-weight: bold; /* Negrita */
+  transition: background 0.3s; /* Suave */
+}
+
+.form-comentarios button:hover { /* Hover form */
+  background: #cf711f; /* Más oscuro */
+}
+
+/* ===== NEWSLETTER ===== */
+.newsletter { /* Sección newsletter */
+  padding: 60px 10%; /* Espaciado */
+  text-align: center; /* Centrado */
+  background: #fafafa; /* Fondo */
+}
+
+.newsletter h2 { /* Título newsletter */
+  font-size: 2rem; /* Tamaño */
+  margin-bottom: 15px; /* Espaciado */
+  color: #e67e22; /* Naranja */
+}
+
+.newsletter p { /* Texto newsletter */
+  margin-bottom: 20px; /* Espaciado */
+}
+
+.newsletter form { /* Formulario */
+  display: flex; /* Flexbox */
+  justify-content: center; /* Centrado */
+  gap: 10px; /* Espacio */
+  flex-wrap: wrap; /* Salto de línea */
+}
+
+.newsletter input { /* Campo input */
+  padding: 10px 15px; /* Espaciado */
+  border: 2px solid #e67e22; /* Borde naranja */
+  border-radius: 30px; /* Redondeado */
+  outline: none; /* Sin borde azul */
+}
+
+.newsletter button { /* Botón newsletter */
+  background: #e67e22; /* Naranja */
+  color: white; /* Texto blanco */
+  border: none; /* Sin borde */
+  padding: 10px 25px; /* Espaciado */
+  border-radius: 30px; /* Redondeado */
+  cursor: pointer; /* Manito */
+  font-weight: bold; /* Negrita */
+}
+
+.newsletter button:hover { /* Hover botón */
+  background: #cf711f; /* Más oscuro */
+}
+
+/* ===== NUEVO FOOTER ===== */
+.nuevo-footer { /* Contenedor footer */
+  background: #222; /* Negro */
+  color: white; /* Texto blanco */
+  padding: 50px 10% 20px; /* Espaciado */
+}
+
+.footer-contenedor { /* Contenedor columnas */
+  display: grid; /* Grid */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Responsivo */
+  gap: 40px; /* Espacio */
+  margin-bottom: 30px; /* Espaciado */
+}
+
+.footer-col h3 { /* Títulos columnas */
+  margin-bottom: 15px; /* Espaciado */
+  color: #e67e22; /* Naranja */
+}
+
+.footer-col p { /* Texto columna */
+  line-height: 1.5; /* Espaciado */
+}
+
+.footer-col ul { /* Listas */
+  list-style: none; /* Sin viñetas */
+  padding: 0; /* Sin padding */
+}
+
+.footer-col ul li { /* Items lista */
+  margin-bottom: 10px; /* Espaciado */
+}
+
+.footer-col ul li a { /* Links lista */
+  color: #fff; /* Blanco */
+  text-decoration: none; /* Sin subrayado */
+  transition: color 0.3s; /* Suave */
+}
+
+.footer-col ul li a:hover { /* Hover links */
+  color: #e67e22; /* Naranja */
+}
+
+.redes a { /* Links redes */
+  display: inline-block; /* En línea */
+  margin-right: 15px; /* Espacio */
+  color: #fff; /* Blanco */
+  text-decoration: none; /* Sin subrayado */
+  transition: color 0.3s; /* Suave */
+}
+
+.redes a:hover { /* Hover redes */
+  color: #e67e22; /* Naranja */
+}
+
+.footer-bottom { /* Pie de footer */
+  border-top: 1px solid #444; /* Línea gris */
+  padding-top: 15px; /* Espaciado */
+  text-align: center; /* Centrado */
+  font-size: 0.9rem; /* Texto pequeño */
+  color: #aaa; /* Gris claro */
+}
